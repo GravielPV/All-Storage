@@ -1,0 +1,74 @@
+.qty-selector {
+  display: inline-flex;
+  align-items: center;
+  border: 2px solid #e2e8f0;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.qty-selector__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: #f8fafc;
+  color: #475569;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.qty-selector--small .qty-selector__btn {
+  width: 28px;
+  height: 28px;
+  font-size: 0.75rem;
+}
+
+.qty-selector--medium .qty-selector__btn {
+  width: 34px;
+  height: 34px;
+  font-size: 0.85rem;
+}
+
+.qty-selector__btn:hover:not(:disabled) {
+  background: #6366f1;
+  color: #fff;
+}
+
+.qty-selector__btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.qty-selector__input {
+  width: 38px;
+  text-align: center;
+  border: none;
+  border-left: 1px solid #e2e8f0;
+  border-right: 1px solid #e2e8f0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #1e293b;
+  background: #fff;
+  -moz-appearance: textfield;
+}
+
+.qty-selector--small .qty-selector__input {
+  width: 32px;
+  height: 28px;
+  font-size: 0.75rem;
+}
+
+.qty-selector--medium .qty-selector__input {
+  height: 34px;
+}
+
+.qty-selector__input::-webkit-outer-spin-button,
+.qty-selector__input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.qty-selector__input:focus {
+  outline: none;
+  background: #eef2ff;
+}

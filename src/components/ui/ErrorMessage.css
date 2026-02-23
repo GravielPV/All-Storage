@@ -1,0 +1,43 @@
+.error-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 2rem;
+  text-align: center;
+  gap: 0.5rem;
+}
+
+.error-message__icon {
+  font-size: 2.5rem;
+  color: #ef4444;
+  margin-bottom: 0.5rem;
+}
+
+.error-message__title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.error-message__text {
+  color: #64748b;
+  font-size: 0.95rem;
+  max-width: 400px;
+}
+
+.error-message__btn {
+  margin-top: 1rem;
+  padding: 0.6rem 1.5rem;
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.error-message__btn:hover {
+  background: #4f46e5;
+}

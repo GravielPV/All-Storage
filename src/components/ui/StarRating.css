@@ -1,0 +1,41 @@
+.star-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.star-rating__stars {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+}
+
+.star-rating__star {
+  font-size: 0.85rem;
+}
+
+.star-rating__star--full {
+  color: #f59e0b;
+  fill: #f59e0b;
+}
+
+.star-rating__star--half {
+  color: #f59e0b;
+  fill: #f59e0b;
+  opacity: 0.55;
+}
+
+.star-rating__star--empty {
+  color: #cbd5e1;
+}
+
+.star-rating__rate {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #475569;
+}
+
+.star-rating__count {
+  font-size: 0.75rem;
+  color: #94a3b8;
+}
